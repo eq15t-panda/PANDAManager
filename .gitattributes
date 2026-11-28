@@ -1,0 +1,13 @@
+# Normalise line endings: store LF in the repo, avoid CRLF churn on Windows
+* text=auto
+*.ipynb text eol=lf
+*.py    text eol=lf
+*.md    text eol=lf
+*.json  text eol=lf
+*.svg   text eol=lf
+
+# Binary files
+*.png binary
+*.h5  binary
+*.npz binary
+*.tif binary
